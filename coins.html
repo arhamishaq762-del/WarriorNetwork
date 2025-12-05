@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WarriorNetwork Coins - Purchase in-game coins to spend on items, upgrades, and more.">
+    <title>Coins - WarriorNetwork Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="WarriorNetwork Logo" class="logo-icon">
+                    <div class="logo-text">
+                        <h1>WarriorNetwork</h1>
+                        <span>play.warriornetwork.fun</span>
+                    </div>
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="store.html" class="active">Store</a></li>
+                        <li><a href="https://dsc.gg/warriorsnetwork/" target="_blank">Support</a></li>
+                        <li><a href="https://dsc.gg/warriorsnetwork/" target="_blank">Discord</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="store.html">Store</a>
+                <span>/</span>
+                <span>Coins</span>
+            </div>
+            <h1><span class="gradient-text">Coins</span></h1>
+            <p>Purchase in-game coins to buy items, upgrades, and exclusive content from our in-game shop!</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="product-grid">
+                <!-- 100 Coins -->
+                <div class="product-card">
+                    <div class="product-icon" style="color: #f59e0b;">🪙</div>
+                    <h3>100 Coins</h3>
+                    <p class="description">Perfect for small purchases</p>
+                    <div class="product-price">₹99 <span>INR</span></div>
+                    <ul style="text-align: left; color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1.5rem;">
+                        <li>• 100 In-game coins</li>
+                        <li>• Instant delivery</li>
+                        <li>• Great for trying out the shop</li>
+                    </ul>
+                    <button class="btn btn-primary">Purchase</button>
+                </div>
+
+                <!-- 500 Coins -->
+                <div class="product-card featured">
+                    <div class="product-icon" style="color: #f59e0b;">💰</div>
+                    <h3>500 Coins</h3>
+                    <p class="description">Best value for regular players</p>
+                    <div class="product-price">₹499 <span>INR</span></div>
+                    <ul style="text-align: left; color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1.5rem;">
+                        <li>• 500 In-game coins</li>
+                        <li>• Instant delivery</li>
+                        <li>• Save compared to 100 coin pack</li>
+                        <li>• Most popular choice!</li>
+                    </ul>
+                    <button class="btn btn-primary">Purchase</button>
+                </div>
+
+                <!-- 1000 Coins -->
+                <div class="product-card">
+                    <div class="product-icon" style="color: #f59e0b;">💎</div>
+                    <h3>1000 Coins</h3>
+                    <p class="description">Maximum value for dedicated players</p>
+                    <div class="product-price">₹999 <span>INR</span></div>
+                    <ul style="text-align: left; color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1.5rem;">
+                        <li>• 1000 In-game coins</li>
+                        <li>• Instant delivery</li>
+                        <li>• Best savings overall</li>
+                        <li>• For serious shoppers</li>
+                    </ul>
+                    <button class="btn btn-primary">Purchase</button>
+                </div>
+            </div>
+
+            <section class="section text-center mt-2">
+                <div class="card" style="max-width: 600px; margin: 0 auto;">
+                    <h3>💡 What can you buy with coins?</h3>
+                    <p style="margin-bottom: 0;">Use your coins in our in-game shop to purchase:</p>
+                    <ul style="text-align: left; color: var(--text-secondary); margin-top: 1rem;">
+                        <li>• Custom items and gear</li>
+                        <li>• Cosmetic upgrades</li>
+                        <li>• Special abilities and perks</li>
+                        <li>• Exclusive in-game content</li>
+                        <li>• And much more!</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section text-center">
+                <a href="store.html" class="btn btn-secondary">← Back to Store</a>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 WarriorNetwork. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="store.html">Store</a>
+                    <a href="https://dsc.gg/warriorsnetwork/" target="_blank">Discord</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Payment Modal -->
+    <div class="modal-overlay" id="paymentModal">
+        <div class="modal-content">
+            <div class="modal-icon">📱</div>
+            <h3>Scan to Pay</h3>
+            <img src="qr.png" alt="Payment QR Code" class="modal-qr">
+            <p>Scan the QR code above to complete your payment.</p>
+            <p style="font-size: 0.9rem; border-top: 1px solid var(--border-color); padding-top: 1rem;">
+                Join our Discord server to confirm your payment. Once confirmed, your Rank, Key, or Coins will be delivered to you in-game.
+            </p>
+
+            <div class="modal-actions">
+                <button class="btn btn-secondary" onclick="closeModal()">Close</button>
+                <a href="https://dsc.gg/warriorsnetwork/" target="_blank" class="btn btn-discord">Join Discord</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('paymentModal');
+
+        // Open Modal
+        document.querySelectorAll('.product-card .btn-primary').forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                modal.classList.add('active');
+            });
+        });
+
+        // Close Modal
+        function closeModal() {
+            modal.classList.remove('active');
+        }
+
+        // Close on outside click
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>

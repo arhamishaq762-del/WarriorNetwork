@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WarriorNetwork - Premium Minecraft Server featuring PvP and Lifesteal game modes. Join now at play.warriornetwork.fun">
+    <title>WarriorNetwork - Minecraft Server</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="WarriorNetwork Logo" class="logo-icon">
+                    <div class="logo-text">
+                        <h1>WarriorNetwork</h1>
+                        <span>play.warriornetwork.fun</span>
+                    </div>
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="store.html">Store</a></li>
+                        <li><a href="https://dsc.gg/warriorsnetwork/" target="_blank">Support</a></li>
+                        <li><a href="https://dsc.gg/warriorsnetwork/" target="_blank">Discord</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to <span class="gradient-text">WarriorNetwork</span></h1>
+            <p class="subtitle">Your Ultimate Minecraft PvP & Lifesteal Experience</p>
+            
+            <div class="server-ip" onclick="copyIP()">
+                <code>play.warriornetwork.fun</code>
+                <span class="copy-hint">Click to copy</span>
+            </div>
+
+            <div>
+                <a href="store.html" class="btn btn-primary btn-lg">Visit Store</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <section class="section">
+                <h2 class="text-center">Our <span class="gradient-text">Game Modes</span></h2>
+                <p class="text-center">Experience the thrill of competitive Minecraft with our carefully crafted game modes</p>
+                
+                <div class="gamemode-grid">
+                    <!-- PvP Card -->
+                    <div class="gamemode-card coming-soon">
+                        <div class="coming-soon-badge">Coming Soon</div>
+                        <div class="icon">⚔️</div>
+                        <h3>PvP</h3>
+                        <p>Engage in intense player versus player combat! Test your skills against other warriors in our action-packed PvP arenas. Climb the leaderboards, earn rewards, and prove yourself as the ultimate fighter.</p>
+                        <ul style="text-align: left; color: var(--text-secondary); margin-top: 1rem;">
+                            <li>✓ Custom Kits & Loadouts</li>
+                            <li>✓ Ranked Matches</li>
+                            <li>✓ Weekly Tournaments</li>
+                            <li>✓ Exclusive Rewards</li>
+                        </ul>
+                    </div>
+
+                    <!-- Lifesteal Card -->
+                    <div class="gamemode-card">
+                        <div class="icon">❤️</div>
+                        <h3>Lifesteal</h3>
+                        <p>The classic survival twist! Every kill grants you an extra heart, and every death costs you one. Build your base, gather resources, and hunt down enemies to grow stronger. Don't lose all your hearts!</p>
+                        <ul style="text-align: left; color: var(--text-secondary); margin-top: 1rem;">
+                            <li>✓ Heart Stealing Mechanics</li>
+                            <li>✓ Custom Enchants</li>
+                            <li>✓ Base Building</li>
+                            <li>✓ Economy System</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section text-center">
+                <h2>Why Choose <span class="gradient-text">WarriorNetwork</span>?</h2>
+                <p>Join thousands of players who have made WarriorNetwork their home</p>
+                
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">🛡️</div>
+                        <h3>Anti-Cheat Protection</h3>
+                        <p>Our advanced anti-cheat ensures fair gameplay for everyone. Play without worry!</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Low Latency</h3>
+                        <p>Optimized servers provide smooth, lag-free gameplay experience.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">👥</div>
+                        <h3>Active Community</h3>
+                        <p>Join our friendly community of players and make new friends!</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 WarriorNetwork. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="store.html">Store</a>
+                    <a href="https://dsc.gg/warriorsnetwork/" target="_blank">Discord</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function copyIP() {
+            navigator.clipboard.writeText('play.warriornetwork.fun').then(() => {
+                const ipElement = document.querySelector('.server-ip');
+                const originalText = ipElement.querySelector('.copy-hint').textContent;
+                ipElement.querySelector('.copy-hint').textContent = 'Copied!';
+                setTimeout(() => {
+                    ipElement.querySelector('.copy-hint').textContent = originalText;
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
